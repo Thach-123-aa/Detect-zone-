@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+
+# Log files
+*.log
+
+# Video outputs
+*.mp4
+
+# Data files (nếu bạn không muốn đưa các file zone lên)
+# *.npy
